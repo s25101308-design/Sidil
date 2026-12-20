@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#dff4ff">
+<title>Sidil's Gallery</title>
+<style>
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #244c7a;
+  background: #dff4ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+header {
+  padding: 1.25rem 1.5rem;
+  background: #a5d8ff;
+  border-bottom: 1px solid #78c8f4;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav {
+  margin-left: auto;
+}
+
+nav a {
+  color: #244c7a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: #e879a8;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.nav-button {
+  display: inline-block;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  background: #fffde7;
+  color: #244c7a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-button:hover,
+.nav-button:focus-visible,
+.nav-button:active {
+  background: #f9b7d1;
+  color: #244c7a;
+  text-decoration: none;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 4.5rem) 1.5rem;
+}
+
+.intro {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.intro h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.intro p {
+  margin: 0;
+  color: #7a4da6;
+}
+
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 1.25rem;
+}
+
+.art-card {
+  margin: 0;
+  padding: 0.75rem;
+  overflow: hidden;
+  background: #fffde7;
+  border: 2px solid #f9b7d1;
+  border-radius: 1.25rem;
+  box-shadow: 0 5px 18px rgb(122 77 166 / 10%);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.art-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgb(122 77 166 / 16%);
+}
+
+.art-card img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  background: #e9f7ff;
+  border-radius: 0.6rem;
+}
+
+.art-card figcaption {
+  padding: 0.8rem 0.25rem 0.2rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+footer {
+  padding: 0.75rem 1.5rem;
+  background: #dff4ff;
+  border-top: 1px solid #c8e8f8;
+  color: #7a9ab5;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="header-content">
+    <p class="site-name">★ Sidil's Drawings</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a class="nav-button" href="Sidil.html">Home</a></li>
+        <li><a class="nav-button" href="About.html">About</a></li>
+        <li><a class="nav-button" href="Gallery.html" aria-current="page">Gallery</a></li>
+        <li><a class="nav-button" href="Contacts.html">Contacts</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="intro" aria-labelledby="gallery-title">
+    <h1 id="gallery-title">⭐Sidil's Gallery⭐</h1>
+    <p></p> A collection of my artwork. Click an image to see it full size</p>
+  </section>
+
+  <section class="art-grid" aria-label="Artwork">
+    <figure class="art-card">
+      <a href="Arts/Anna.jpg"><img src="Arts/Anna.jpg" alt="Anna artwork" loading="lazy"></a>
+      <figcaption>Anna</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Cool Guy.jpg"><img src="Arts/Cool Guy.jpg" alt="Cool Guy artwork" loading="lazy"></a>
+      <figcaption>Cool Guy</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Hydrant.jpg"><img src="Arts/Hydrant.jpg" alt="Hydrant artwork" loading="lazy"></a>
+      <figcaption>Hydrant</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Iring.png"><img src="Arts/Iring.png" alt="Iring artwork" loading="lazy"></a>
+      <figcaption>Iring</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Little Miss Purple.jpg"><img src="Arts/Little Miss Purple.jpg" alt="Little Miss Purple artwork" loading="lazy"></a>
+      <figcaption>Little Miss Purple</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Little Mushroom(2).png"><img src="Arts/Little Mushroom(2).png" alt="Little Mushroom artwork" loading="lazy"></a>
+      <figcaption>Little Mushroom (2)</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Little Mushoom.jpg"><img src="Arts/Little Mushoom.jpg" alt="Little Mushoom artwork" loading="lazy"></a>
+      <figcaption>Little Mushoom</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Mama.jpg"><img src="Arts/Mama.jpg" alt="Mama artwork" loading="lazy"></a>
+      <figcaption>Mama</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Pretty Guy.jpg"><img src="Arts/Pretty Guy.jpg" alt="Pretty Guy artwork" loading="lazy"></a>
+      <figcaption>Pretty Guy</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Pumpkin on the head.jpg"><img src="Arts/Pumpkin on the head.jpg" alt="Pumpkin on the head artwork" loading="lazy"></a>
+      <figcaption>Pumpkin on the head</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/The Elf.jpg"><img src="Arts/The Elf.jpg" alt="The Elf artwork" loading="lazy"></a>
+      <figcaption>The Elf</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Yeple gall.jpg"><img src="Arts/Yeple gall.jpg" alt="Yeple gall artwork" loading="lazy"></a>
+      <figcaption>Yeple gall</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/Away With The Faries.jpg"><img src="Arts/Away With The Faries.jpg" alt="Away With The Faries artwork" loading="lazy"></a>
+      <figcaption>Away With The Faries</figcaption>
+    </figure>
+    <figure class="art-card">
+      <a href="Arts/blue.jpg"><img src="Arts/blue.jpg" alt="blue artwork" loading="lazy"></a>
+      <figcaption>Blue</figcaption>
+    </figure>
+     <figure class="art-card">
+      <a href="Arts/Green.jpg"><img src="Arts/Green.jpg" alt="Green artwork" loading="lazy"></a>
+      <figcaption>Green</figcaption>
+    </figure>
+  </section>
+</main>
+<footer>
+  <p>&copy; 2026 Sidil's Drawings</p>
+</footer>
+</body>
+</html>
