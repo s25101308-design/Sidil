@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidil's Contacts</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #dff4ff;
+  color: #244c7a;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+header {
+  padding: 1.25rem 1.5rem;
+  background: #a5d8ff;
+  border-bottom: 1px solid #78c8f4;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+nav {
+  margin-left: auto;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-button {
+  display: inline-block;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  background: #fffde7;
+  color: #244c7a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-button:hover,
+.nav-button:focus-visible,
+.nav-button:active {
+  background: #f9b7d1;
+  color: #244c7a;
+  text-decoration: none;
+}
+
+main {
+  padding: 2rem;
+}
+
+.contact-box {
+  max-width: 800px;
+  margin: 1.5rem auto;
+  padding: 1.25rem 1.5rem;
+  background: hsl(180, 40%, 96%);
+  border: 3px solid #f9b7d1;
+  border-radius: 1.25rem;
+  box-shadow: 0 0.75rem 1.75rem rgba(122, 77, 166, 0.16);
+  text-align: left;
+  color: #244c7a;
+}
+
+.contact-box .intro-message {
+  margin: 0 0 1rem;
+  font-size: clamp(1.05rem, 2.5vw, 1.35rem);
+  line-height: 1.6;
+  font-weight: bold;
+  text-align: center;
+}
+
+.contact-details {
+  width: fit-content;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.contact-details a {
+  color: #244c7a;
+  font-weight: bold;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.contact-details a:hover,
+.contact-details a:focus-visible {
+  color: #244c7a;
+}
+
+.featured-art {
+  max-width: 900px;
+  margin: 2rem auto;
+}
+
+.featured-art a {
+  display: block;
+}
+
+.featured-art img {
+  display: block;
+  width: 100%;
+  height: min(70vh, 620px);
+  margin: 0;
+  object-fit: contain;
+  background: #fffde7;
+  border-radius: 0.5rem;
+}
+
+.art-card {
+  margin: 0;
+  padding: 0.75rem;
+  background: #fffde7;
+  border: 2px solid #f9b7d1;
+  border-radius: 1.25rem;
+  box-shadow: 0 0.75rem 1.75rem rgba(122, 77, 166, 0.16);
+}
+
+.art-card figcaption {
+  padding-top: 0.6rem;
+  font-weight: bold;
+  color: #244c7a;
+}
+
+footer {
+  padding: 0.75rem 1.5rem;
+  background: #dff4ff;
+  border-top: 1px solid #c8e8f8;
+  color: #7a9ab5;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+</style>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <p class="site-name">★ Sidil's Drawings</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a class="nav-button" href="Sidil.html">Home</a></li>
+          <li><a class="nav-button" href="About.html">About</a></li>
+          <li><a class="nav-button" href="Gallery.html">Gallery</a></li>
+          <li><a class="nav-button" href="Contacts.html" aria-current="page">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>⭐Sidil's Contacts⭐</h1>
+    <div class="contact-box">
+      <p class="intro-message">If you have any questions or would like to get in touch, feel free to reach out!</p>
+      <div class="contact-details">
+        <p>Email: <a href="mailto:Sidil@gmail.com">Sidil@gmail.com</a></p>
+        <p>Instagram: <a href="https://instagram.com/sidil" target="_blank" rel="noopener noreferrer">sidil_0_o</a></p>
+        <p>Phone: 123-456-7890</p>
+      </div>
+    </div>
+    <section class="featured-art" aria-label="Featured artwork">
+      <figure class="art-card">
+        <a href="Arts/Yeple gall.jpg"><img src="Arts/Yeple gall.jpg" alt="Yeple gall artwork" loading="lazy"></a>
+        <figcaption>Yeple gall</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Sidil's Drawings</p>
+  </footer>
+</body>
+</html>
